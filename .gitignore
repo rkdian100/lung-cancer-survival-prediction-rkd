@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Data
+data/*.zip
+data/*.tar*
+data/*.7z
+data/*.parquet
+data/*.feather
+data/*.npy
+data/*.npz
+data/*.pkl
+data/*.joblib
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
